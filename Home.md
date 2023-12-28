@@ -25,5 +25,5 @@
 - Cannot resize image if the format is ```[]()](https://stackoverflow.com/a/62908160/5783745)```
 <br> Instead use  ```<img>```
 
-
-
+## References
+- https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#quoting-text
