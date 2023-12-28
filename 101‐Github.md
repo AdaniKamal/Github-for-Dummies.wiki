@@ -1,6 +1,6 @@
 # Welcome to the 101-Github.md wiki!
 
-|** Code/Symbol **  | **Function**      |
+| Code/Symbol  | **Function**      |
 | ------------- | ------------- |
 | #             | H1            |
 | ##            | H2            |
