@@ -13,7 +13,7 @@
 |` `````` `| For box       |
 |`>`        | Quote         |
 | > :memo: | emoji  |
-|` <b></b>` | For box  |
+|` ----` | line  |
 |`<b></b>` | For box  |
 
 <br>
