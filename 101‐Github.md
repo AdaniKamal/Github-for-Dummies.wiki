@@ -1,6 +1,6 @@
 # Welcome to the 101-Github.md wiki!
 
-| Code/Symbol   | Function      |
+|** Code/Symbol **  | **Function**      |
 | ------------- | ------------- |
 | #             | H1            |
 | ##            | H2            |
@@ -12,7 +12,7 @@
 |`<!-- -->` | Comment       |
 |` `````` `| For box       |
 |`>`        | Quote         |
-|` <b></b>` | For box  |
+| > :memo: | emoji  |
 |` <b></b>` | For box  |
 |`<b></b>` | For box  |
 
