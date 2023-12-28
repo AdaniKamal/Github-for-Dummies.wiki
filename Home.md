@@ -5,16 +5,16 @@
 | #             | H1            |
 | ##            | H2            |
 | ###           | H3            |
-|``` <b></b>``` | Bold          |
-|```<img src="https://" width="35">```  | Image  |
-|```<p>  </p>```| Paragraph     |
-|```align="center"``` | centre  |
-|```<!-- -->``` | Comment       |
-|``` `````` ```| For box       |
-|```>```        | Quote         |
-|``` <b></b>``` | For box  |
-|``` <b></b>``` | For box  |
-|``` <b></b>``` | For box  |
+|`<b></b>` | Bold          |
+|`<img src="https://" width="35">`| Image  |
+|`<p>  </p>`| Paragraph     |
+|`align="center"` | centre  |
+|`<!-- -->` | Comment       |
+|` `````` `| For box       |
+|`>`        | Quote         |
+|` <b></b>` | For box  |
+|` <b></b>` | For box  |
+|`<b></b>` | For box  |
 
 <br>
 
@@ -24,6 +24,8 @@
 
 - Cannot resize image if the format is ```[]()](https://stackoverflow.com/a/62908160/5783745)```
 <br> Instead use  ```<img>```
+
+<br>
 
 ## References
 - https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#quoting-text
