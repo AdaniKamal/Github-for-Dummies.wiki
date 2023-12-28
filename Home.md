@@ -15,3 +15,15 @@
 |``` <b></b>``` | For box  |
 |``` <b></b>``` | For box  |
 |``` <b></b>``` | For box  |
+
+<br>
+
+## Notes:
+- Image --> copy or drag & drop image into any **issue**, and copy/paste the url from the code that is automatically generated into **md**. 
+<br> Example code: ```![image](https://user-images.example.com/81180309-2b51f000-8fee-11ea-8a78-ddfe8c3)```
+
+- Cannot resize image if the format is ```[]()](https://stackoverflow.com/a/62908160/5783745)```
+<br> Instead use  ```<img>```
+
+
+
