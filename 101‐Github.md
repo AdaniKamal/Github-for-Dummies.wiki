@@ -19,6 +19,15 @@
 |`<b></b>` | For box  |
 |`<b></b>` | For box  |
 
+<b>Create a table</b>
+
+```
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+```
+
 <br>
 
 ## Notes:
